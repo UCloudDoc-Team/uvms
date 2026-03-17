@@ -49,14 +49,8 @@
 
 * [立即购买语音套餐包](https://console.ucloud.cn/uvms/buy?Purpose=1)
 
-## 8.申请号码（按需）
 
-如您对号码外显、号码归属地等有特殊要求，如需要靓号、95号、指定号码作为主叫号码等，您需要申请专享号码。
-
-* [点击申请号码](https://console.ucloud.cn/uvms/interval)
-
-
-## 9.语音呼叫
+## 8.语音呼叫
 
 您可通过语音消息服务控制台或调用发送API/SDK，发起语音呼叫请求，对被叫号码进行语音模板播报。
 
@@ -64,7 +58,7 @@
 * 对接发送API或SDK：[API文档](https://docs.ucloud.cn/api/uvms-api/send_uvms_message)、[SDK文档](https://docs.ucloud.cn/uvms/SDK)
 
 
-## 10.查询回执
+## 9.查询回执
 
 查询回执状态、查询数据统计等信息，支持如下几种方式：
 
