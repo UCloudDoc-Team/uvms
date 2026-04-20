@@ -18,7 +18,7 @@
    * 国内语音
      * [创建模板](/uvms/guide/domestic/template.md)
      * [创建任务](/uvms/guide/domestic/task.md)
-     * [申请号码](/uvms/guide/domestic/number.md)
+    
 * 相关文档
    * [API文档](https://docs.ucloud.cn/api/uvms-api/send_uvms_message)
    * [SDK文档](/uvms/SDK.md)
